@@ -2441,7 +2441,7 @@
     },
     {
       "_id": "prod_1779880830003",
-      "name": "Emami H&T rice 730gm pouch",
+      "name": "Emami H&T rice 1lt  pouch",
       "image": [
         "https://raw.githubusercontent.com/iFrugal/json-data-keeper/main/kb-v4/images/category/emamioil/sub-category/healthandtasty/products/prod_1779880830003_0.webp?t=1779880832042"
       ],
@@ -2461,7 +2461,7 @@
       },
       "publish": true,
       "createdAt": "2026-05-27T11:20:32.042Z",
-      "updatedAt": "2026-06-23T17:11:52.148Z",
+      "updatedAt": "2026-11-30T12:41:25.416Z",
       "updatedBy": "kbmasale12@gmail.com",
       "categoryId": "emamioil",
       "categoryName": "Emami oil",
