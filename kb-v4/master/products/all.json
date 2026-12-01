@@ -2345,7 +2345,7 @@
     },
     {
       "_id": "prod_1779883683035",
-      "name": "Kings Soyabean Oil 750gm Bottle ",
+      "name": "Kings Soyabean Oil 1 LTR Bottle ",
       "image": [
         "https://raw.githubusercontent.com/iFrugal/json-data-keeper/main/kb-v4/images/category/kingsoil/sub-category/soyabinoil/products/prod_1779883683035_0.png?t=1779883686625"
       ],
@@ -2365,7 +2365,7 @@
       },
       "publish": true,
       "createdAt": "2026-05-27T12:08:06.625Z",
-      "updatedAt": "2026-06-23T17:13:42.147Z",
+      "updatedAt": "2026-12-01T09:26:00.656Z",
       "updatedBy": "kbmasale12@gmail.com",
       "categoryId": "kingsoil",
       "categoryName": "Kings oil",
