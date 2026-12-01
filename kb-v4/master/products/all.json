@@ -6623,7 +6623,7 @@
       ],
       "unit": "1 box",
       "stock": 0,
-      "price": 0,
+      "price": 1800,
       "discount": 0,
       "description": "",
       "more_details": {
@@ -6637,7 +6637,7 @@
       },
       "publish": true,
       "createdAt": "2026-12-01T08:43:50.376Z",
-      "updatedAt": "2026-12-01T08:58:22.807Z",
+      "updatedAt": "2026-12-01T08:59:30.102Z",
       "updatedBy": "kbmasale12@gmail.com",
       "categoryId": "vitalife",
       "categoryName": "VITALIFE",
