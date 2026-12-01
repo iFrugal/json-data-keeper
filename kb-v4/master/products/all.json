@@ -6399,7 +6399,7 @@
         "https://raw.githubusercontent.com/iFrugal/json-data-keeper/main/kb-v4/images/category/vitalife/sub-category/vitalifesoyabinoil/products/prod_1796111544466_0.jpg?t=1796111546874"
       ],
       "unit": "1 box",
-      "stock": 1,
+      "stock": 0,
       "price": 2472,
       "discount": 0,
       "description": "",
@@ -6414,7 +6414,7 @@
       },
       "publish": true,
       "createdAt": "2026-12-01T07:52:26.874Z",
-      "updatedAt": "2026-12-01T07:58:58.736Z",
+      "updatedAt": "2026-12-01T08:00:03.931Z",
       "updatedBy": "kbmasale12@gmail.com",
       "categoryId": "vitalife",
       "categoryName": "VITALIFE",
