@@ -6398,7 +6398,7 @@
       "image": [
         "https://raw.githubusercontent.com/iFrugal/json-data-keeper/main/kb-v4/images/category/vitalife/sub-category/vitalifesoyabinoil/products/prod_1796111544466_0.jpg?t=1796111546874"
       ],
-      "unit": "1 Piece",
+      "unit": "1 box",
       "stock": 1,
       "price": 2472,
       "discount": 0,
@@ -6414,14 +6414,15 @@
       },
       "publish": true,
       "createdAt": "2026-12-01T07:52:26.874Z",
-      "updatedAt": "2026-12-01T07:52:26.874Z",
+      "updatedAt": "2026-12-01T07:58:58.736Z",
       "updatedBy": "kbmasale12@gmail.com",
       "categoryId": "vitalife",
       "categoryName": "VITALIFE",
       "categoryOrder": 21,
       "subCategoryId": "vitalifesoyabinoil",
       "subCategoryName": "VITALIFE SOYABIN OIL",
-      "subCategoryOrder": 1
+      "subCategoryOrder": 1,
+      "pcsPerUnit": 12
     }
   ]
 }
