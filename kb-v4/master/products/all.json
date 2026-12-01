@@ -1,5 +1,5 @@
 {
-  "total": 207,
+  "total": 208,
   "products": [
     {
       "_id": "prod_1779815428514",
@@ -6511,6 +6511,37 @@
       "publish": true,
       "createdAt": "2026-12-01T08:19:17.270Z",
       "updatedAt": "2026-12-01T08:23:29.198Z",
+      "updatedBy": "kbmasale12@gmail.com",
+      "categoryId": "vitalife",
+      "categoryName": "VITALIFE",
+      "categoryOrder": 21,
+      "subCategoryId": "vitalifesoyabinoil",
+      "subCategoryName": "VITALIFE SOYABIN OIL",
+      "subCategoryOrder": 1
+    },
+    {
+      "_id": "prod_1796113646862",
+      "name": "VITALIFE SOYA 500 ml bottle",
+      "image": [
+        "https://raw.githubusercontent.com/iFrugal/json-data-keeper/main/kb-v4/images/category/vitalife/sub-category/vitalifesoyabinoil/products/prod_1796113646862_0.jpg?t=1796113649546"
+      ],
+      "unit": "1 Piece",
+      "stock": 0,
+      "price": 1848,
+      "discount": 0,
+      "description": "",
+      "more_details": {
+        "Key Features": "",
+        "Storage Tips": "",
+        "Type": "",
+        "Shelf Life": "",
+        "Manufacturer Details": "",
+        "Marketed By": "",
+        "Return Policy": ""
+      },
+      "publish": true,
+      "createdAt": "2026-12-01T08:27:29.546Z",
+      "updatedAt": "2026-12-01T08:27:29.546Z",
       "updatedBy": "kbmasale12@gmail.com",
       "categoryId": "vitalife",
       "categoryName": "VITALIFE",
