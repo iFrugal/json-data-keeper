@@ -6706,7 +6706,7 @@
       },
       "publish": true,
       "createdAt": "2026-12-02T10:15:07.466Z",
-      "updatedAt": "2026-12-02T10:15:35.629Z",
+      "updatedAt": "2026-12-02T10:16:55.434Z",
       "updatedBy": "kbmasale12@gmail.com",
       "categoryId": "kingsoil",
       "categoryName": "Kings oil",
@@ -6714,7 +6714,7 @@
       "subCategoryId": "soyabinoil",
       "subCategoryName": "Soyabean Oil",
       "subCategoryOrder": 2,
-      "pcsPerUnit": 8
+      "pcsPerUnit": 24
     }
   ]
 }
