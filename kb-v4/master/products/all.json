@@ -4953,7 +4953,7 @@
       "unit": "1 box",
       "stock": 0,
       "price": 1824,
-      "discount": 2,
+      "discount": 0,
       "description": "",
       "more_details": {
         "Key Features": "",
@@ -4966,7 +4966,7 @@
       },
       "publish": true,
       "createdAt": "2026-06-02T15:58:52.262Z",
-      "updatedAt": "2026-12-02T08:10:02.147Z",
+      "updatedAt": "2026-12-02T08:11:59.520Z",
       "updatedBy": "kbmasale12@gmail.com",
       "categoryId": "doctorschoiceoil",
       "categoryName": "Doctors Choice Oil",
