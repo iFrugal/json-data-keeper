@@ -4978,14 +4978,14 @@
     },
     {
       "_id": "prod_1780415702845",
-      "name": "Doctors' Choice Refined Soyabean 750gm Pouch ",
+      "name": "Doctors' Choice Refined Soyabean 1 LTR Pouch ",
       "image": [
         "https://raw.githubusercontent.com/iFrugal/json-data-keeper/main/kb-v4/images/category/doctorschoiceoil/sub-category/soyabeanoil/products/prod_1780415702845_0.png?t=1780415705735"
       ],
       "unit": "1 box",
-      "stock": 15,
-      "price": 1560,
-      "discount": 2,
+      "stock": 0,
+      "price": 1788,
+      "discount": 0,
       "description": "",
       "more_details": {
         "Key Features": "",
@@ -4998,14 +4998,15 @@
       },
       "publish": true,
       "createdAt": "2026-06-02T15:55:05.735Z",
-      "updatedAt": "2026-06-02T15:55:05.735Z",
+      "updatedAt": "2026-12-02T08:11:25.463Z",
       "updatedBy": "kbmasale12@gmail.com",
       "categoryId": "doctorschoiceoil",
       "categoryName": "Doctors Choice Oil",
       "categoryOrder": 15,
       "subCategoryId": "soyabeanoil",
       "subCategoryName": "Soyabean Oil ",
-      "subCategoryOrder": 2
+      "subCategoryOrder": 2,
+      "pcsPerUnit": 12
     },
     {
       "_id": "prod_1780416575888",
