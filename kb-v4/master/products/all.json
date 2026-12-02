@@ -4891,9 +4891,9 @@
         "https://raw.githubusercontent.com/iFrugal/json-data-keeper/main/kb-v4/images/category/doctorschoiceoil/sub-category/soyabeanoil/products/prod_1780416124696_0.jpeg?t=1780416128140"
       ],
       "unit": "1 box",
-      "stock": 15,
+      "stock": 0,
       "price": 1565,
-      "discount": 2,
+      "discount": 0,
       "description": "",
       "more_details": {
         "Key Features": "",
@@ -4906,7 +4906,7 @@
       },
       "publish": true,
       "createdAt": "2026-06-02T16:02:08.140Z",
-      "updatedAt": "2026-12-02T08:18:38.454Z",
+      "updatedAt": "2026-12-02T08:20:01.965Z",
       "updatedBy": "kbmasale12@gmail.com",
       "categoryId": "doctorschoiceoil",
       "categoryName": "Doctors Choice Oil",
