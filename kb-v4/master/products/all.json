@@ -1,5 +1,5 @@
 {
-  "total": 213,
+  "total": 214,
   "products": [
     {
       "_id": "prod_1779815428514",
@@ -6715,6 +6715,37 @@
       "subCategoryName": "Soyabean Oil",
       "subCategoryOrder": 2,
       "pcsPerUnit": 24
+    },
+    {
+      "_id": "prod_1796368595530",
+      "name": "Kings Rice Bran Oil 1ltr Pouch",
+      "image": [
+        "https://raw.githubusercontent.com/iFrugal/json-data-keeper/main/kb-v4/images/category/kingsoil/sub-category/kingsricebranoil/products/prod_1796368595530_0.jpg?t=1796368597612"
+      ],
+      "unit": "1 Piece",
+      "stock": 0,
+      "price": 1560,
+      "discount": 0,
+      "description": "",
+      "more_details": {
+        "Key Features": "",
+        "Storage Tips": "",
+        "Type": "",
+        "Shelf Life": "",
+        "Manufacturer Details": "",
+        "Marketed By": "",
+        "Return Policy": ""
+      },
+      "publish": true,
+      "createdAt": "2026-12-04T07:16:37.612Z",
+      "updatedAt": "2026-12-04T07:16:37.612Z",
+      "updatedBy": "kbmasale12@gmail.com",
+      "categoryId": "kingsoil",
+      "categoryName": "Kings oil",
+      "categoryOrder": 8,
+      "subCategoryId": "kingsricebranoil",
+      "subCategoryName": "Kings Rice Bran oil",
+      "subCategoryOrder": 3
     }
   ]
 }
