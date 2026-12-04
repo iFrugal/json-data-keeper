@@ -3,7 +3,7 @@
     "id": "kingsoil",
     "name": "Kings oil"
   },
-  "total": 2,
+  "total": 3,
   "subcategories": [
     {
       "id": "mustardoil",
@@ -17,6 +17,13 @@
       "name": "Soyabean Oil",
       "order": 2,
       "image": "https://raw.githubusercontent.com/iFrugal/json-data-keeper/main/kb-v4/images/category/kingsoil/sub-category/soyabinoil.jpg?t=1779883561157",
+      "updatedBy": "kbmasale12@gmail.com"
+    },
+    {
+      "id": "kingsricebranoil",
+      "name": "Kings Rice Bran oil",
+      "order": 3,
+      "image": "https://raw.githubusercontent.com/iFrugal/json-data-keeper/main/kb-v4/images/category/kingsoil/sub-category/kingsricebranoil.jpg?t=1796368170702",
       "updatedBy": "kbmasale12@gmail.com"
     }
   ]
